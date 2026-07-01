@@ -1,0 +1,193 @@
+/* ===================================================================
+   COMPANY PAGE (company.html)
+   Asymmetrical, editorial-style layout.
+=================================================================== */
+
+.company-hero {
+  min-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  padding: 150px 0 80px;
+}
+.company-hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 40vw;
+  height: 100%;
+  background: url('../images/hero-space.webp') center/cover;
+  opacity: 0.15;
+  mask-image: linear-gradient(to left, black, transparent);
+  -webkit-mask-image: linear-gradient(to left, black, transparent);
+  pointer-events: none;
+}
+
+.company-page-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: start;
+  margin-top: 60px;
+}
+
+.cp-left {
+  position: relative;
+  z-index: 2;
+}
+
+.cp-right {
+  position: relative;
+  z-index: 1;
+}
+
+.cp-right::before {
+  content: "";
+  position: absolute;
+  top: -40px;
+  left: -40px;
+  width: 100%;
+  height: 100%;
+  border: 1px solid var(--v-line-strong);
+  border-radius: 20px;
+  z-index: -1;
+}
+
+.cp-visual {
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 40px 100px rgba(0,0,0,0.6);
+  position: relative;
+}
+
+.cp-visual img {
+  width: 100%;
+  height: auto;
+  display: block;
+  filter: grayscale(20%) contrast(1.1);
+}
+
+.cp-table-wrap {
+  background: rgba(10, 16, 32, 0.4);
+  border: 1px solid var(--v-line);
+  border-radius: 20px;
+  padding: 50px 60px;
+  backdrop-filter: blur(10px);
+  margin-bottom: 60px;
+}
+
+.company-table th, .company-table td {
+  padding: 26px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  line-height: 2;
+  letter-spacing: 0.04em;
+}
+
+.cp-greeting {
+  position: relative;
+  margin-top: 120px;
+  padding-left: 50px;
+  border-left: 2px solid var(--v-accent);
+}
+
+.cp-greeting h2 {
+  font-family: var(--serif);
+  font-size: 2.2rem;
+  color: #fff;
+  margin-bottom: 30px;
+  letter-spacing: 0.05em;
+}
+
+.cp-greeting p {
+  color: var(--v-text);
+  line-height: 2.3;
+  margin-bottom: 24px;
+  letter-spacing: 0.06em;
+}
+
+.cp-ceo-img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3/4;
+  height: auto;
+  margin-top: 24px;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+}
+
+@media(max-width: 900px) {
+  /* SP order: map → profile table → greeting → photo (smaller) */
+  .company-page-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+  .cp-left, .cp-right { display: contents; }
+  /* reveal cannot observe display:contents wrappers — force their content visible */
+  .cp-left > *, .cp-right > * { opacity: 1 !important; transform: none !important; }
+  .cp-table-wrap { order: 1; margin-bottom: 44px; }
+  .cp-visual { order: 2; margin-bottom: 44px; width: 100%; align-self: center; margin-left: auto; margin-right: auto; }
+  .cp-greeting { order: 3; margin-top: 0; padding-left: 22px; }
+  .cp-ceo-img {
+    order: 4;
+    position: static;
+    width: 58%;
+    max-width: 230px;
+    height: auto;
+    margin: 40px auto 0;
+  }
+  .cp-right::before { display: none; }
+}
+
+/* ===== OUR NETWORK cards (previously unstyled) ===== */
+.network-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 16px;
+  margin-top: 54px;
+}
+.net-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 120px;
+  padding: 30px 22px;
+  border: 1px solid var(--v-line);
+  border-radius: 16px;
+  background: rgba(10, 16, 32, 0.45);
+  transition: transform 0.35s var(--ease), border-color 0.35s var(--ease), background 0.35s var(--ease);
+}
+.net-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--v-accent);
+  background: rgba(132, 180, 236, 0.06);
+}
+.net-card h3 {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: 1rem;
+  line-height: 1.7;
+  letter-spacing: 0.03em;
+  color: #fff;
+}
+
+/* hero lead spacing */
+.company-hero .page-lead{margin-top:36px;}
+
+/* 沿革: トップと同じく timeline を左寄せに（余白も調整） */
+.svp-sec .history{margin-top:40px;margin-left:0;margin-right:auto;}
+
+/* SP: 会社概要テーブルを縦積み（ラベルの下に値を全幅表示）で読みやすく */
+@media(max-width:680px){
+  .cp-table-wrap{padding:30px 22px;}
+  #company .company-table tr{display:block;padding:14px 0;border-bottom:1px solid var(--line);}
+  #company .company-table tr:first-child{padding-top:0;}
+  #company .company-table th,
+  #company .company-table td{display:block;width:auto;padding:0;border:none;}
+  #company .company-table th{color:var(--accent);font-size:.72rem;letter-spacing:.12em;margin-bottom:7px;}
+  #company .company-table td{font-size:.92rem;line-height:1.85;color:var(--text);word-break:break-all;}
+}

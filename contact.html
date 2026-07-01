@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CONTACT｜株式会社YMS</title>
+  <meta name="description" content="株式会社YMSへのお問い合わせ。ご相談はフォーム・お電話・メールよりお気軽にご連絡ください。">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="株式会社YMS">
+  <meta property="og:title" content="CONTACT｜株式会社YMS">
+  <meta property="og:description" content="ご相談はフォーム・お電話・メールよりお気軽にご連絡ください。">
+  <meta property="og:image" content="images/hero-space.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/jpeg" href="images/favicon.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@400;500;600;700&family=Zen+Kaku+Gothic+New:wght@300;400;500;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=70">
+  <link rel="stylesheet" href="css/service-page.css?v=2">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <div class="stage" aria-hidden="true">
+    <canvas id="stars"></canvas>
+    <div class="stage-earth"></div>
+    <div class="stage-glow"></div>
+  </div>
+
+  <header class="site-header" id="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo"><img src="images/logo.webp" alt="株式会社YMS" class="logo-img"></a>
+      <nav class="gnav" aria-label="メインナビゲーション">
+        <ul>
+          <li><a href="service.html">SERVICE</a></li>
+          <li><a href="works.html">WORKS</a></li>
+          <li><a href="company.html">COMPANY</a></li>
+          <li><a href="contact.html" class="nav-cta">CONTACT</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="メニュー" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <nav class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="index.html">HOME</a></li>
+      <li><a href="service.html">SERVICE</a></li>
+      <li><a href="works.html">WORKS</a></li>
+      <li><a href="company.html">COMPANY</a></li>
+      <li><a href="contact.html">CONTACT</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="contact" style="min-height:auto;padding:210px 0 0;">
+      <div class="container">
+        <p class="breadcrumb" style="text-align:center;"><a href="index.html">HOME</a><span>›</span>CONTACT</p>
+        <p class="eyebrow center">CONTACT — お問い合わせ</p>
+        <h1 class="contact-title split">その出会いから、<br>はじめましょう。</h1>
+        <p class="page-lead reveal" style="text-align:center;margin:0 auto 60px;max-width:700px;">下記フォームよりお気軽にご相談ください。<br>内容を確認のうえ、<br class="br-sp">担当者よりご連絡いたします。</p>
+
+        <!-- FormSubmit: action のメールアドレスが受信先です。変更する場合はここを書き換えてください。
+             ※初回送信時、このアドレス宛に届く確認メールのリンクを一度クリックして有効化が必要です。 -->
+        <form class="contact-form reveal" id="contactForm" action="https://formsubmit.co/toshiharu.yamauchi@yieldmatchingsave.com" method="post" novalidate>
+          <input type="hidden" name="_subject" value="【YMS】Webサイトからのお問い合わせ">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_template" value="table">
+          <div class="field">
+            <label for="cf-name">お名前 <span class="req">必須</span></label>
+            <input type="text" id="cf-name" name="name" autocomplete="name" required placeholder="山田 太郎">
+          </div>
+          <div class="field">
+            <label for="cf-company">会社名</label>
+            <input type="text" id="cf-company" name="company" autocomplete="organization" placeholder="株式会社○○">
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="cf-email">メールアドレス <span class="req">必須</span></label>
+              <input type="email" id="cf-email" name="email" autocomplete="email" required placeholder="example@mail.com">
+            </div>
+            <div class="field">
+              <label for="cf-tel">電話番号</label>
+              <input type="tel" id="cf-tel" name="tel" autocomplete="tel" placeholder="090-0000-0000">
+            </div>
+          </div>
+          <div class="field">
+            <label for="cf-message">お問い合わせ内容 <span class="req">必須</span></label>
+            <textarea id="cf-message" name="message" rows="6" required placeholder="ご相談内容をご記入ください。"></textarea>
+          </div>
+          <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;" aria-hidden="true">
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          <div class="form-submit">
+            <button type="submit" class="form-btn">送信する</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- お問い合わせの流れ -->
+    <section class="svp-sec">
+      <div class="wrap">
+        <div class="svp-sec-head reveal-stagger">
+          <p class="eyebrow center">FLOW</p>
+          <h2 class="svp-h2">お問い合わせの流れ</h2>
+        </div>
+        <ol class="svp-steps svp-steps--3 reveal">
+          <li><span class="svp-step-no">01</span><h4>フォーム送信</h4><p>必要事項をご入力のうえ送信してください。</p></li>
+          <li><span class="svp-step-no">02</span><h4>内容を確認</h4><p>担当者が内容を確認します。</p></li>
+          <li><span class="svp-step-no">03</span><h4>折り返しご連絡</h4><p>担当者よりご連絡いたします。</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 直接のご連絡 -->
+    <section class="svp-sec">
+      <div class="wrap">
+        <div class="svp-sec-head reveal-stagger">
+          <p class="eyebrow center">DIRECT</p>
+          <h2 class="svp-h2">お電話・メールでも</h2>
+          <p class="svp-lead">お急ぎの場合や、フォーム以外を<br class="br-sp">ご希望の場合はこちらから。</p>
+        </div>
+        <div class="contact-links reveal">
+          <a href="mailto:toshiharu.yamauchi@yieldmatchingsave.com" class="contact-link">
+            <span class="cl-label">MAIL</span>
+            <span class="cl-value">toshiharu.yamauchi@yieldmatchingsave.com</span>
+          </a>
+          <a href="tel:09063725145" class="contact-link">
+            <span class="cl-label">TEL</span>
+            <span class="cl-value">090-6372-5145</span>
+            <span class="cl-note">平日 10:00〜18:00（定休日：日曜日）</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap"><div class="page-foot"><a href="index.html" class="back-home">← BACK TO HOME</a></div></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <img src="images/logo.webp" alt="株式会社YMS" class="logo-img">
+      <nav class="footer-nav" aria-label="フッターナビ">
+        <a href="index.html">HOME</a>
+        <a href="index.html#about">ABOUT</a>
+        <a href="service.html">SERVICE</a>
+        <a href="index.html#results">RESULTS</a>
+        <a href="works.html">WORKS</a>
+        <a href="index.html#message">MESSAGE</a>
+        <a href="company.html">COMPANY</a>
+        <a href="contact.html">CONTACT</a>
+      </nav>
+      <p class="footer-address">〒531-0075　大阪府大阪市北区大淀南2-1-1 グランドメゾン新梅田タワー1101</p>
+      <p class="copyright">&copy; 2026 YMS Co., Ltd. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <div class="float-cta">
+    <button class="to-top" id="toTop" aria-label="トップへ戻る">↑</button>
+  </div>
+
+  <script src="js/main.js?v=21"></script>
+  <script src="js/contact-form.js?v=2"></script>
+</body>
+</html>

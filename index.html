@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>株式会社YMS｜人と人の出会いで、人生は変わる</title>
+  <meta name="description" content="株式会社YMSは「人と人の出会いで、人生は変わる」を理念に、マーケティングマッチング・海外展開支援・スポーツチーム支援でビジネスのご縁を提供します。大阪から全国、そして世界へ。">
+  <!-- OGP / SNS（公開時は content の画像・URL を https://（本番ドメイン）の絶対URLに変更してください） -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="株式会社YMS">
+  <meta property="og:title" content="株式会社YMS｜人と人の出会いで、人生は変わる">
+  <meta property="og:description" content="マーケティングマッチング・海外展開支援・スポーツチーム支援でビジネスのご縁を提供します。大阪から全国、そして世界へ。">
+  <meta property="og:image" content="images/hero-space.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/jpeg" href="images/favicon.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@400;500;600;700&family=Zen+Kaku+Gothic+New:wght@300;400;500;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=70">
+</head>
+<body>
+  <!-- Premium Decorations -->
+  <div class="orb-container">
+    <div class="orb cyan"></div>
+    <div class="orb blue"></div>
+  </div>
+
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ===== Cosmic stage (live background) ===== -->
+  <div class="stage" aria-hidden="true">
+    <canvas id="stars"></canvas>
+    <div class="stage-earth"></div>
+    <div class="stage-glow"></div>
+  </div>
+
+  <!-- ===== Header (non-fixed: scrolls away, side indicator takes over) ===== -->
+  <header class="site-header" id="header">
+    <div class="header-inner">
+      <a href="#hero" class="logo"><img src="images/logo.webp" alt="株式会社YMS" class="logo-img"></a>
+      <nav class="gnav" aria-label="メインナビゲーション">
+        <ul>
+          <li><a href="service.html">SERVICE</a></li>
+          <li><a href="works.html">WORKS</a></li>
+          <li><a href="company.html">COMPANY</a></li>
+          <li><a href="contact.html" class="nav-cta">CONTACT</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="メニュー" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <!-- ===== Chapter nav (side indicator) ===== -->
+  <nav class="chapters" id="chapters" aria-label="章ナビゲーション">
+    <ul>
+      <li><a href="#about" data-label="ABOUT"><i>01</i></a></li>
+      <li><a href="#service" data-label="SERVICE"><i>02</i></a></li>
+      <li><a href="#results" data-label="RESULTS"><i>03</i></a></li>
+      <li><a href="#works" data-label="WORKS"><i>04</i></a></li>
+      <li><a href="#message" data-label="MESSAGE"><i>05</i></a></li>
+      <li><a href="#company" data-label="COMPANY"><i>06</i></a></li>
+      <li><a href="#contact" data-label="CONTACT"><i>07</i></a></li>
+    </ul>
+  </nav>
+
+  <!-- ===== Mobile menu ===== -->
+  <nav class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="index.html">HOME</a></li>
+      <li><a href="service.html">SERVICE</a></li>
+      <li><a href="works.html">WORKS</a></li>
+      <li><a href="company.html">COMPANY</a></li>
+      <li><a href="contact.html">CONTACT</a></li>
+    </ul>
+  </nav>
+
+  <main>
+
+  <!-- ===== 01 Hero ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <h1 class="hero-brand-main split">YMS CO., <br class="br-sp">LTD.</h1>
+      <p class="hero-tagline">Marketing &amp; Advisor</p>
+      <span class="hero-line" aria-hidden="true"></span>
+      <p class="hero-philosophy">人と人の出会いで、人生は変わる。</p>
+    </div>
+    <a href="#about" class="scroll-down" aria-label="スクロール"><span>SCROLL</span><i></i></a>
+  </section>
+
+  <!-- ===== Statement interlude ===== -->
+  <section class="statement">
+    <div class="container">
+      <p class="statement-text split">人と人が正しくつながることで、<br>事業は動き、可能性は広がる。</p>
+      <p class="statement-sub reveal">私たちは「出会いの力」を信じ、ビジネスの前進を支援しています。</p>
+    </div>
+  </section>
+
+  <!-- ===== 02 About (v2 — asymmetric split) ===== -->
+  <section class="sectionv" id="about" style="position:relative;overflow:hidden;">
+    <div class="bg-text-watermark" style="top: 30%;">ABOUT</div>
+    <div class="wrap split-grid">
+      <div class="split-copy reveal-stagger">
+        <p class="eyebrow">ABOUT — 02</p>
+        <h2 class="h2v">大阪を拠点に、<br>全国、そして世界へ。</h2>
+        <p class="leadv">株式会社YMSは、<strong>マーケティングマッチング・海外展開支援・スポーツチーム支援</strong>を行う企業です。</p>
+        <p class="leadv">人を起点にしたご縁づくりで、クライアントの事業成長を支援しています。</p>
+        <p class="mission">— この理念のもと、ビジネスのご縁を提供します。</p>
+      </div>
+      <div class="split-visual reveal">
+        <div class="frame">
+          <img src="images/about-handshake.webp" alt="ビジネスのご縁が世界へ広がるイメージ">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 03 Service (v2 — alternating asymmetric rows) ===== -->
+  <section class="sectionv" id="service" style="position: relative; overflow: hidden;">
+    <div class="bg-text-watermark" style="top: 30%;">SERVICES</div>
+    <div class="wrap reveal">
+      <div class="sec-head-v reveal-stagger">
+        <p class="eyebrow">SERVICE — 03</p>
+        <h2 class="h2v center">YMSの事業</h2>
+        <p class="leadv center">人と人をつなぐことを起点に、3つの事業を展開しています。</p>
+      </div>
+
+      <div class="svc-rows">
+        <article class="split-grid svc-item">
+          <div class="split-copy reveal-stagger">
+            <span class="svc-num">01</span>
+            <h3 class="h3v">マーケティングマッチング</h3>
+            <p class="svc-catch-v">地域と人をつなぎ、事業を前に進める</p>
+          </div>
+          <div class="split-visual reveal">
+            <div class="frame">
+              <img src="images/service-01-match.webp" alt="マーケティングマッチング">
+            </div>
+          </div>
+        </article>
+
+        <article class="split-grid reverse svc-item">
+          <div class="split-copy reveal-stagger">
+            <span class="svc-num">02</span>
+            <h3 class="h3v">海外展開支援</h3>
+            <p class="svc-catch-v">信頼できる海外との出会いをつくる</p>
+          </div>
+          <div class="split-visual reveal">
+            <div class="frame">
+              <img src="images/service-02.webp" alt="海外展開支援">
+            </div>
+          </div>
+        </article>
+
+        <article class="split-grid svc-item">
+          <div class="split-copy reveal-stagger">
+            <span class="svc-num">03</span>
+            <h3 class="h3v">スポーツチーム支援</h3>
+            <p class="svc-catch-v">社会性と収益性を両立する支援</p>
+          </div>
+          <div class="split-visual reveal">
+            <div class="club-frame">
+              <div class="club-plate"><img src="images/osaka-city-sc.webp" alt="Osaka City SC" class="club-logo"></div>
+              <span class="club-cap">支援先 / Partner Club</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="flow reveal flow-v">
+        <span class="flow-step">企業の課題</span>
+        <span class="flow-sep">／</span>
+        <span class="flow-step flow-main">株式会社YMS<em>マッチング設計</em></span>
+        <span class="flow-sep">／</span>
+        <span class="flow-step">実行・成果創出</span>
+      </div>
+      <p class="flow-note reveal">企業の課題に対して、適切な人・企業とのマッチングを設計し、実行と成果創出までを支えます。</p>
+      <p class="flow-note reveal">既存のご支援先企業、提携する顧問・パートナー、成果報酬型の営業パートナー、士業をはじめとした専門家、メディア関係者（テレビ局 等）— 多様なご縁を通じて案件が寄せられています。</p>
+      <div class="more-wrap center"><a href="service.html" class="btn btn-primary btn-arrow">事業内容を詳しく見る</a></div>
+    </div>
+  </section>
+
+  <!-- ===== 04 Results ===== -->
+  <section class="section results" id="results" style="position:relative;overflow:hidden;">
+    <div class="bg-text-watermark" style="top: 30%;">RESULTS</div>
+    <div class="container">
+      <div class="sec-head center">
+        <p class="overline">RESULTS — 04</p>
+        <h2 class="big-title split">出会いを、成果に。</h2>
+        <p class="sec-desc reveal">人と人の出会いを起点に、さまざまな業界で事業支援を行ってきました。その結果として、以下のような成果を生み出しています。</p>
+      </div>
+      <div class="stats">
+        <div class="stat reveal">
+          <p class="stat-num" data-count="1">1<i>億円規模</i></p>
+          <p class="stat-label">年間売上構築支援</p>
+        </div>
+        <div class="stat reveal">
+          <p class="stat-num" data-count="2000">2,000<i>万円規模</i></p>
+          <p class="stat-label">年間売上支援</p>
+        </div>
+        <div class="stat reveal">
+          <p class="stat-num small">J1<i>クラブチーム</i></p>
+          <p class="stat-label">スポーツ事業支援</p>
+        </div>
+        <div class="stat reveal">
+          <p class="stat-num small">複数<i>業界</i></p>
+          <p class="stat-label">実行支援実績</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===== 05 Works (horizontal) ===== -->
+  <section class="works" id="works" style="position: relative;">
+    <div class="bg-text-watermark" style="top: 30%;">CASE STUDY</div>
+    <div class="works-head">
+      <div class="container">
+        <p class="eyebrow">WORKS — 05</p>
+        <h2 class="big-title split">支援事例</h2>
+        <p class="drag-hint reveal">SCROLL ↓ / →</p>
+      </div>
+    </div>
+    <div class="works-pin" id="worksPin">
+    <div class="works-sticky">
+    <div class="works-track" id="worksTrack">
+      <article class="work">
+        <div class="work-no">01</div>
+        <p class="work-cat">SPORTS</p>
+        <h3>サッカーJ1クラブチーム</h3>
+        <p class="work-sub">クラブチームと社会連携による新規事業・スポンサー支援</p>
+        <dl><div><dt>課題</dt><dd>スポンサー価値の最大化、新たな事業創出</dd></div><div><dt>支援</dt><dd>社会連携型スポンサー設計</dd></div><div><dt>成果</dt><dd><b>年間売上支援 500万円規模</b></dd></div></dl>
+      </article>
+      <article class="work">
+        <div class="work-no">02</div>
+        <p class="work-cat">FINANCE EDU</p>
+        <h3>金融教育事業会社</h3>
+        <p class="work-sub">金融教育代理店モデルの構築支援</p>
+        <dl><div><dt>課題</dt><dd>販売チャネルの確立</dd></div><div><dt>支援</dt><dd>代理店スキーム設計／パートナー構築</dd></div><div><dt>成果</dt><dd><b>年間売上構築支援 1億円規模</b></dd></div></dl>
+      </article>
+      <article class="work">
+        <div class="work-no">03</div>
+        <p class="work-cat">SES / DEV</p>
+        <h3>SES・システム開発会社</h3>
+        <p class="work-sub">SES人材確保および開発案件の受注支援</p>
+        <dl><div><dt>課題</dt><dd>人材不足と案件獲得</dd></div><div><dt>支援</dt><dd>人材・案件マッチング支援</dd></div><div><dt>成果</dt><dd><b>年間売上支援 500万円規模</b></dd></div></dl>
+      </article>
+      <article class="work">
+        <div class="work-no">04</div>
+        <p class="work-cat">HEALTHCARE</p>
+        <h3>産業医会社</h3>
+        <p class="work-sub">企業向け福利厚生サービス構築支援</p>
+        <dl><div><dt>課題</dt><dd>サービス価値の明確化・販路拡大</dd></div><div><dt>支援</dt><dd>導入スキーム設計</dd></div><div><dt>成果</dt><dd><b>年間売上構築支援 1,000万円規模</b></dd></div></dl>
+      </article>
+      <article class="work">
+        <div class="work-no">05</div>
+        <p class="work-cat">CONSULTING</p>
+        <h3>節税・コンサルティング会社</h3>
+        <p class="work-sub">節税ニーズを持つ企業とのビジネスマッチング支援</p>
+        <dl><div><dt>課題</dt><dd>見込み顧客との接点創出</dd></div><div><dt>支援</dt><dd>企業マッチング（ニーズ発掘・紹介）</dd></div><div><dt>成果</dt><dd><b>年間売上支援 2,000万円規模</b></dd></div></dl>
+      </article>
+      <article class="work">
+        <div class="work-no">06</div>
+        <p class="work-cat">SALES</p>
+        <h3>営業会社</h3>
+        <p class="work-sub">他府県への顧客拡大に向けたリード支援</p>
+        <dl><div><dt>課題</dt><dd>商圏拡大</dd></div><div><dt>支援</dt><dd>他地域企業とのマッチング支援</dd></div><div><dt>成果</dt><dd><b>年間契約支援 500万円規模</b></dd></div></dl>
+      </article>
+    </div>
+    </div>
+    </div>
+    <div class="container more-wrap center" style="margin-top: 50px;"><a href="works.html" class="btn btn-primary btn-arrow">事例を一覧で見る</a></div>
+  </section>
+
+  <!-- ===== 06 Message ===== -->
+  <section class="section message" id="message" style="position:relative;overflow:hidden;">
+    <div class="bg-text-watermark" style="top: 30%;">MESSAGE</div>
+    <div class="container message-grid">
+      <div class="message-photo reveal">
+        <img src="images/ceo.webp" alt="株式会社YMS 代表取締役 山内 利治" class="ceo-photo">
+        <p class="ceo-name">山内 利治<span>Toshiharu Yamauchi｜代表取締役</span></p>
+      </div>
+      <div class="message-body">
+        <p class="overline">MESSAGE — 06</p>
+        <h2 class="big-title split">成果は偶然ではなく、<br>出会いの積み重ねだった</h2>
+        <div class="reveal">
+          <p>事業に関わる中で、私は多くの意思決定の現場を見てきました。その違いは、能力や情熱ではなく、誰と、どのタイミングで出会えていたかでした。</p>
+          <p>適切な相手と、適切なタイミングで出会うこと。その積み重ねが、事業を前に進め、成果につながってきたのだと実感しています。</p>
+          <p>企業の課題を整理し、適切な人・企業との関係を設計すること。そして、実行と成果につながる判断を行うこと。株式会社YMSの支援は、代表である山内が中心となり、関係構築と意思決定の起点を担います。</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- History -->
+    <div class="container history" id="history">
+      <ol class="timeline">
+        <li class="reveal"><span class="ty">2010</span><div><h4>内装材メーカー勤務</h4><p>2012年 売上 1億4,000万円</p></div></li>
+        <li class="reveal"><span class="ty">2014</span><div><h4>外資系金融機関勤務</h4><p>週3件契約 × 37週 達成</p></div></li>
+        <li class="reveal"><span class="ty">2017</span><div><h4>株式会社YMS 立ち上げ</h4><p>立ち上げ23ヶ月で100社契約</p></div></li>
+        <li class="reveal"><span class="ty">2022</span><div><h4>大阪進出支援がメインに</h4><p>関東の契約増加に伴い注力</p></div></li>
+        <li class="reveal"><span class="ty">2024</span><div><h4>海外進出支援スタート</h4><p>企業の海外展開支援を開始</p></div></li>
+        <li class="reveal"><span class="ty">2026</span><div><h4>10期目を迎える</h4><p>大阪から全国・世界へ</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===== 07 Company (v2 — asymmetric: details left / cityscape right) ===== -->
+  <section class="sectionv" id="company" style="position:relative;overflow:hidden;">
+    <div class="bg-text-watermark" style="top: 30%;">COMPANY</div>
+    <div class="wrap split-grid split-top">
+      <div class="split-copy reveal-stagger">
+        <p class="eyebrow">COMPANY — 07</p>
+        <h2 class="h2v">会社概要</h2>
+        <p class="leadv" style="margin-top: 30px;">株式会社YMSは大阪・梅田を拠点に、全国のクライアントへの事業支援を行っています。</p>
+        <div class="more-wrap" style="margin-top: 40px;"><a href="company.html" class="btn btn-primary btn-arrow">会社概要を見る</a></div>
+      </div>
+      <div class="split-visual reveal">
+        <div class="frame portrait map-frame">
+          <iframe
+            src="https://maps.google.com/maps?q=%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E5%8C%97%E5%8C%BA%E5%A4%A7%E6%B7%80%E5%8D%972-1-1%20%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%89%E3%83%A1%E3%82%BE%E3%83%B3%E6%96%B0%E6%A2%85%E7%94%B0%E3%82%BF%E3%83%AF%E3%83%BC&z=16&output=embed"
+            title="株式会社YMS 所在地マップ" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          <span class="map-pin" aria-hidden="true"></span>
+        </div>
+        <p class="figure-cap">大阪・梅田<span>グランドメゾン新梅田タワー 1101</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 08 Contact ===== -->
+  <section class="contact" id="contact" style="position:relative;overflow:hidden;">
+    <div class="bg-text-watermark" style="top: 30%;">CONTACT</div>
+    <div class="container">
+      <p class="eyebrow center">CONTACT — 08</p>
+      <h2 class="contact-title split">その出会いから、<br>はじめましょう。</h2>
+      <p class="page-lead reveal" style="text-align:center;margin:0 auto 60px;max-width:700px;">下記フォームよりお気軽にご相談ください。<br>内容を確認のうえ、<br class="br-sp">担当者よりご連絡いたします。</p>
+
+      <!-- FormSubmit: action のメールアドレスが受信先です。変更する場合はここを書き換えてください。
+           ※初回送信時、このアドレス宛に届く確認メールのリンクを一度クリックして有効化が必要です。 -->
+      <form class="contact-form reveal" id="contactForm" action="https://formsubmit.co/toshiharu.yamauchi@yieldmatchingsave.com" method="post" novalidate>
+        <input type="hidden" name="_subject" value="【YMS】Webサイトからのお問い合わせ">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_template" value="table">
+        <div class="field">
+          <label for="cf-name">お名前 <span class="req">必須</span></label>
+          <input type="text" id="cf-name" name="name" autocomplete="name" required placeholder="山田 太郎">
+        </div>
+        <div class="field">
+          <label for="cf-company">会社名</label>
+          <input type="text" id="cf-company" name="company" autocomplete="organization" placeholder="株式会社○○">
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="cf-email">メールアドレス <span class="req">必須</span></label>
+            <input type="email" id="cf-email" name="email" autocomplete="email" required placeholder="example@mail.com">
+          </div>
+          <div class="field">
+            <label for="cf-tel">電話番号</label>
+            <input type="tel" id="cf-tel" name="tel" autocomplete="tel" placeholder="090-0000-0000">
+          </div>
+        </div>
+        <div class="field">
+          <label for="cf-message">お問い合わせ内容 <span class="req">必須</span></label>
+          <textarea id="cf-message" name="message" rows="6" required placeholder="ご相談内容をご記入ください。"></textarea>
+        </div>
+        <!-- honeypot: bots fill this, humans don't (FormSubmit uses _honey) -->
+        <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;" aria-hidden="true">
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        <div class="form-submit">
+          <button type="submit" class="form-btn">送信する</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <img src="images/logo.webp" alt="株式会社YMS" class="logo-img">
+      <nav class="footer-nav" aria-label="フッターナビ">
+        <a href="index.html">HOME</a>
+        <a href="index.html#about">ABOUT</a>
+        <a href="service.html">SERVICE</a>
+        <a href="index.html#results">RESULTS</a>
+        <a href="works.html">WORKS</a>
+        <a href="index.html#message">MESSAGE</a>
+        <a href="company.html">COMPANY</a>
+        <a href="contact.html">CONTACT</a>
+      </nav>
+      <p class="footer-address">〒531-0075　大阪府大阪市北区大淀南2-1-1 グランドメゾン新梅田タワー1101</p>
+      <p class="copyright">&copy; 2026 YMS Co., Ltd. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <div class="float-cta">
+    <a href="#contact" class="float-contact" id="floatContact">無料相談</a>
+    <button class="to-top" id="toTop" aria-label="トップへ戻る">↑</button>
+  </div>
+
+  <script src="js/main.js?v=21"></script>
+  <script src="js/contact-form.js?v=2"></script>
+</body>
+</html>
